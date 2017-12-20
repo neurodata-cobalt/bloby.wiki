@@ -9,4 +9,4 @@
 
 ## Flow diagram
 
-[!image](https://user-images.githubusercontent.com/1017519/34191324-19a2a0f2-e514-11e7-990f-614a6bb334c1.png)
+![Flow Diagram](https://user-images.githubusercontent.com/1017519/34191324-19a2a0f2-e514-11e7-990f-614a6bb334c1.png)
