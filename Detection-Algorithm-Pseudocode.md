@@ -6,3 +6,7 @@
 4. Perform binary erosion on the thresholded image
 5. Find connected components from the eroded image
 6. Find centroids using the connected components
+
+## Flow diagram
+
+[!image](https://user-images.githubusercontent.com/1017519/34191324-19a2a0f2-e514-11e7-990f-614a6bb334c1.png)
